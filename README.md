@@ -1,7 +1,8 @@
 # ig-autoreply
 
-Comment -> DM auto-reply for @hemanth_chakka, running on GitHub Actions. Live since 19 Nov 2026; any-comment mode
-since 19 Nov 2026 evening.
+Comment -> DM auto-reply for @hemanth_chakka, running on GitHub Actions.
+
+**Status: paused.** It ran from 19 Nov 2026 until the workflow was switched off on 29 Nov 2026.
 
 ## What happens
 
